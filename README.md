@@ -60,7 +60,7 @@ For the WordPress regression test, run `wp eval-file /absolute/path/to/backend/t
 
 ## Automatic deployment on Hestia
 
-For kovo.hashtagweb.com.np, push to main and check the Publish VÉLIN workflow in GitHub Actions. A successful run replaces the generated kovo-production branch. Never edit that branch manually. Keep secrets out of the public build.
+Run the Publish VÉLIN workflow manually from GitHub Actions to generate a release. A successful run replaces the generated kovo-production branch. Never edit that branch manually. Keep secrets out of the public build.
 
 The VPS checks for updates every minute. Compare the live /kovo-version.txt with the main commit SHA. WordPress manages the database, uploads, and plugin activation separately. The storefront calls /index.php?rest_route=/kovo/v1/catalog and the corresponding checkout route.
 
